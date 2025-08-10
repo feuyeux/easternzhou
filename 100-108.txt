@@ -159,7 +159,7 @@
 鞠武、Jū Wǔ、燕
 夏扶、Xià Fú、燕
 宋意、Sòng Yì、燕
-代王嘉（公子嘉）、Gōngzǐ Jiā (Dài Wáng)、赵
+代王嘉（公子嘉）、Dài Wáng Jiā (Gōngzǐ Jiā)、赵
 魏王假、Wèi Wáng Jiǎ、魏
 后胜、Hòu Shèng、齐
 齐王建、Qí Wáng Jiàn、齐
@@ -175,10 +175,10 @@
 项燕、Xiàng Yān、楚
 景骐、Jǐng Qí、楚
 负刍、Fù Chú、楚
-昌平君（楚王）、Chāngpíng Jūn、楚
+昌平君（楚王）、Chāngpíng Jūn (Chǔ Wáng)、楚
 王贲、Wáng Bèn、秦
 燕王喜、Yān Wáng Xǐ、燕
-代王嘉（公子嘉）、Gōngzǐ Jiā (Dài Wáng)、赵
+代王嘉（公子嘉）、Dài Wáng Jiā (Gōngzǐ Jiā)、赵
 齐王建、Qí Wáng Jiàn、齐
 后胜、Hòu Shèng、齐
 秦始皇（嬴政）、Qín Shǐ Huáng (Yíng Zhèng)、秦
