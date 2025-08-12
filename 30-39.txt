@@ -62,6 +62,12 @@
 季隗、Jì Kuí、翟
 齐桓公、Qí Huán Gōng、齐
 公孙枝、Gōngsūn Zhī、秦
+太子圉（晋怀公）、Tàizǐ Yǔ、晋
+虢射、Guó Shè、晋
+蛾晰、É Xī、晋
+孟明视、Mèng Míng Shì、秦
+穆姬、Mù Jī、秦
+秦穆公、Qín Mù Gōng、秦
 
 第三十二回
 齐桓公、Qí Huán Gōng、齐
@@ -104,6 +110,7 @@
 公子元、Yuán、齐
 公子潘、Pān、齐
 公子商人、Shāngrén、齐
+公子昭、Zhāo、齐
 楚成王、Chǔ Chéng Wáng、楚
 令尹子文、Zǐ Wén、楚
 成得臣、Chéng Déchén、楚
@@ -172,6 +179,7 @@
 狐毛、Hú Máo、晋
 狐偃、Hú Yǎn、晋
 介子推、Jiè Zǐ Tuī、晋
+壶叔、Hú Shū、晋
 秦穆公、Qín Mù Gōng、秦
 百里奚、Bǎi Lǐ Xī、秦
 繇余、Yáo Yú、秦
@@ -186,6 +194,16 @@
 韩简、Hán Jiǎn、晋
 舟之侨、Zhōu Zhī Qiáo、晋
 邓惛、Dèng Hūn、晋
+秦世子、Qín Shìzǐ、秦
+栾枝、Luán Zhī、晋
+郤溱、Xì Zhēn、晋
+士会、Shì Huì、晋
+羊舌职、Yángshé Zhí、晋
+荀林父、Xún Lín Fù、晋
+先蔑、Xiān Miè、晋
+郑先都、Zhèng Xiān Dū、晋
+寺人勃鞮、Sìrén Bódī、晋
+公子雍、Gōngzǐ Yōng、晋
 
 第三十七回
 晋文公、Jìn Wén Gōng、晋
@@ -196,7 +214,11 @@
 头须、Tóu Xū、晋
 介子推、Jiè Zǐ Tuī、晋
 解张、Xiè Zhāng、晋
-赵姬、Zhào Jī、晋
+赵姬（伯姬）、Zhào Jī (Bó Jī)、晋
+太子驩、Tàizǐ Huān、晋
+徐嬴、Xú Yíng、晋
+偪姞、Bì Jí、晋
+遂氏、Suì Shì、晋
 季隗、Jì Kuí、翟/晋
 叔隗（晋内子）、Shū Kuí、翟/晋
 子盾、Zǐ Dùn、晋

@@ -16,6 +16,39 @@
 齐桓公、Qí Huán Gōng、齐
 鲍叔牙、Bào Shū Yá、齐
 管仲、Guǎn Zhòng、齐
+少姬、Shào Jī、晋
+奚齐、Xī Qí、晋
+卓子、Zhuó Zǐ、晋
+郭偃、Guō Yǎn、晋
+史苏、Shǐ Sū、晋
+卜偃、Bǔ Yǎn、晋
+士蔿、Shì Wěi、晋
+狐姬、Hú Jī、戎/晋
+齐姜、Qí Jiāng、齐/晋
+贾姬、Jiǎ Jī、晋
+贾君、Jiǎ Jūn、晋
+楚成王（熊恽）、Chǔ Chéng Wáng (Xióng Zī)、楚
+堵敖（熊囏）、Dǔ Áo (Xióng Jiān)、楚
+文夫人、Wén Fū Rén、楚
+子元（王子善）、Zǐ Yuán (Wángzǐ Shàn)、楚
+斗伯比、Dòu Bó Bǐ、楚
+斗御疆、Dòu Yù Jiāng、楚
+斗梧、Dòu Wú、楚
+王孙游、Wángsūn Yóu、楚
+王孙嘉、Wángsūn Jiā、楚
+郑文公、Zhèng Wén Gōng、郑
+堵叔、Dǔ Shū、郑
+师叔、Shī Shū、郑
+世子华、Shìzǐ Huá、郑
+叔詹、Shū Zhān、郑
+斗廉、Dòu Lián、楚
+斗谷於菟（子文）、Dòu Gǔ Wū Tú (Zǐ Wén)、楚
+斗班、Dòu Bān、楚
+郧子、Yún Zǐ、郧
+郧夫人、Yún Fū Rén、郧
+屈完、Qū Wán、楚
+斗章、Dòu Zhāng、楚
+鄣君、Zhāng Jūn、鄣
 
 第二十一回
 齐桓公、Qí Huán Gōng、齐
@@ -115,18 +148,25 @@
 骊姬、Lí Jī、晋
 优施、Yōu Shī、晋
 里克、Lǐ Kè、晋
+狐突、Hú Tú、晋
+申生、Shēn Shēng、晋
 荀息、Xún Xī、晋
 虢公、Guó Gōng、虢
-舟之侨、Zhōu Zhī Qiáo、虢
+舟之侨、Zhōu Zhī Qiáo、虢/晋
+犬戎主、Quǎn Róng Zhǔ、戎
 虞公、Yú Gōng、虞
 宫之奇、Gōng Zhī Qí、虞
-百里奚、Bǎi Lǐ Xī、虞
+百里奚（五羖大夫）、Bǎi Lǐ Xī、虞/楚/秦
 秦穆公、Qín Mù Gōng、秦
 公子絷、Gōngzǐ Zhí、秦
-公孙枝、Gōngsūn Zhī、秦
 太史苏、Tài Shǐ Sū、晋
 太卜郭偃、Guō Yǎn、晋
+公孙枝、Gōngsūn Zhī、秦
 伯姬、Bó Jī、晋/秦
+杜氏、Dù Shì、虞
+蹇叔、Jiǎn Shū、齐/周/虞
+王子颓、Wángzǐ Tuí、周
+楚王、Chǔ Wáng、楚
 
 第二十六回
 秦穆公、Qín Mù Gōng、秦
@@ -175,6 +215,8 @@
 里克、Lǐ Kè、晋
 丕郑父、Pī Zhèng Fù、晋
 荀息、Xún Xī、晋
+奚齐、Xī Qí、晋
+卓子、Zhuó Zǐ、晋
 梁五、Liáng Wǔ、晋
 东关五、Dōngguān Wǔ、晋
 屠岸夷、Tú’àn Yí、晋
@@ -187,6 +229,7 @@
 狐突、Hú Tú、晋
 夷吾（晋惠公）、Yí Wú、晋
 重耳、Chóng Ěr、晋
+卓子、Zhuó Zǐ、晋
 梁繇靡、Liáng Yáo Mǐ、晋
 秦穆公、Qín Mù Gōng、秦
 蹇叔、Jiǎn Shū、秦
@@ -214,3 +257,14 @@
 王子带、Wángzǐ Dài、周
 宰周公孔、Zhōu Gōng Kǒng、周
 召伯廖、Shào Bó Liáo、周
+齐桓公、Qí Huán Gōng、齐
+管仲、Guǎn Zhòng、齐
+鲍叔牙、Bào Shū Yá、齐
+隰朋、Xí Péng、齐
+宁越、Níng Yuè、齐
+王子成父、Wángzǐ Chéng Fù、齐
+宾须无、Bīn Xū Wú、齐
+东郭牙、Dōng Guō Yá、齐
+竖貂、Shù Diāo、齐
+易牙、Yì Yá、齐
+公子开方、Gōngzǐ Kāi Fāng、齐

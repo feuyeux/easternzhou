@@ -1,11 +1,16 @@
 
 第十回 楚熊通僭号称王 郑祭足被胁立庶
+陈厉公、Chén Lì Gōng、陈
+伯爰诸、Bó Yuánzhū、陈
+蔡季、Cài Jì、蔡
+公子佗、Gōngzǐ Tuó、陈
 楚熊通（楚武王）、Chǔ Xióng Tōng (Chǔ Wǔwáng)、楚
 斗伯比、Dǒu Bóbǐ、楚
 季梁、Jì Liáng、随
 少师、Shàoshī、随
 薳章、Wěi Zhāng、楚
 屈瑕、Qū Xiá、楚
+斗丹、Dòu Dān、楚
 随侯、Suí Hóu、随
 郑厉公（子突）、Zhèng Lìgōng (Zǐ Tū)、郑
 雍姞、Yōng Jí、宋
@@ -29,6 +34,7 @@
 祭足、Jì Zú、郑
 郑厉公（子突）、Zhèng Lìgōng (Zǐ Tū)、郑
 鲁桓公、Lǔ Huángōng、鲁
+公子柔、Gōngzǐ Róu、鲁
 雍纠、Yōng Jiū、郑
 南宫长万、Nángōng Chángwàn、宋
 猛获、Měng Huò、宋
@@ -52,16 +58,18 @@
 公子黔牟、Gōngzǐ Qiánmóu、卫
 宁跪、Níng Guì、卫
 郑昭公（忽）、Zhèng Zhāogōng (Hū)、郑
-郑厉公、Zhèng Lìgōng、郑
+郑厉公（子突）、Zhèng Lìgōng、郑
 高渠弥、Gāo Qúmí、郑
 檀伯、Tán Bó、郑
 傅瑕、Fù Xiá、郑
 齐襄公、Qí Xiānggōng、齐
+齐僖公、Qí Xī Gōng、齐
 
 第十三回
 鲁桓公、Lǔ Huán Gōng、鲁
 文姜、Wén Jiāng、鲁/齐
 齐襄公、Qí Xiāng Gōng、齐
+鲁庄公、Lǔ Zhuāng Gōng、鲁
 申繻、Shēn Xū、鲁
 施伯、Shī Bó、鲁
 公子庆父、Gōngzǐ Qìngfù、鲁
@@ -77,6 +85,15 @@
 原繁、Yuán Fán、郑
 叔詹、Shū Zhān、郑
 公子仪、Gōngzǐ Yí、郑
+王子成父、Wángzǐ Chéng Fù、齐
+管至父、Guǎn Zhì Fù、齐
+石之纷如、Shí Zhī Fēn Rú、齐
+孟阳、Mèng Yáng、齐
+周庄王、Zhōu Zhuāng Wáng、周
+周公黑肩、Zhōu Gōng Hēi Jiān、周
+王子克、Wángzǐ Kè、周
+辛伯、Xīn Bó、周
+荣叔、Róng Shū、周
 
 第十四回
 齐襄公、Qí Xiāng Gōng、齐
@@ -86,16 +103,31 @@
 施伯、Shī Bó、鲁
 申繻、Shēn Xū、鲁
 颛孙生、Zhuān Sūn Shēng、鲁
-嬴季、Yíng Jì、纪
 纪侯、Jì Hóu、纪
 伯姬、Bó Jī、纪
 叔姬、Shū Jī、纪
-嬴季、Yíng Jì、纪
 楚武王、Chǔ Wǔ Wáng、楚
 熊通、Xióng Tōng、楚
 斗祈、Dòu Qí、楚
 莫敖屈重、Mò Áo Qū Zhòng、楚
 熊赀、Xióng Zī、楚
+嬴季、Yíng Jì、纪
+宋闵公、Sòng Mǐn Gōng、宋
+陈宣公、Chén Xuān Gōng、陈
+蔡哀侯、Cài Āi Hóu、蔡
+卫惠公、Wèi Huì Gōng、卫
+子突、Zǐ Tū、周
+周公忌父、Zhōu Gōng Jì Fù、周
+西虢公、Xī Guó Gōng、虢
+富辰、Fù Chén、周
+连称、Lián Chēng、齐
+管至父、Guǎn Zhì Fù、齐
+王子成父、Wángzǐ Chéng Fù、齐
+公孙无知、Gōngsūn Wú Zhī、齐
+徒人费、Túrén Fèi、齐
+石之纷如、Shí Zhī Fēn Rú、齐
+孟阳、Mèng Yáng、齐
+连妃、Lián Fēi、齐
 
 第十五回
 管夷吾、Guǎn Yí Wú、齐
@@ -124,6 +156,7 @@
 王子成父、Wángzǐ Chéng Fù、齐
 宾须无、Bīn Xū Wú、齐
 东郭牙、Dōng Guō Yá、齐
+仲孙湫、Zhòng Sūn Qiū、齐
 曹沫、Cáo Mò、鲁
 鲁庄公、Lǔ Zhuāng Gōng、鲁
 施伯、Shī Bó、鲁
@@ -143,6 +176,25 @@
 宋闵公、Sòng Mǐn Gōng、宋
 戴叔皮、Dài Shū Pí、宋
 公子御说、Gōngzǐ Yù Yuè、宋
+萧叔大心、Xiāo Shū Dà Xīn、萧
+公子游、Gōngzǐ Yóu、宋
+南宫牛、Nán Gōng Niú、宋
+华督、Huá Dū、宋
+公子目夷、Gōngzǐ Mù Yí、宋
+宋桓公（御说）、Sòng Huán Gōng (Yù Yuè)、宋
+陈宣公、Chén Xuān Gōng、陈
+卫惠公、Wèi Huì Gōng、卫
+公孙耳、Gōngsūn Ěr、卫
+蔡哀侯、Cài Āi Hóu、蔡
+息侯、Xī Hóu、息
+息妫（桃花夫人）、Xī Guī (Táohuā Fūrén)、息
+楚文王（熊赀）、Chǔ Wén Wáng (Xióng Zī)、楚
+薳章、Wěi Zhāng、楚
+斗祈、Dòu Qí、楚
+莫敖屈重、Mò Áo Qū Zhòng、楚
+斗丹、Dòu Dān、楚
+鬻拳、Yù Quán、楚
+公子结、Gōngzǐ Jié、陈
 
 第十八回
 管仲、Guǎn Zhòng、齐
@@ -161,13 +213,14 @@
 鲁庄公、Lǔ Zhuāng Gōng、鲁
 施伯、Shī Bó、鲁
 文姜、Wén Jiāng、鲁/齐
+周釐王、Zhōu Xī Wáng、周
 
 第十九回
 管仲、Guǎn Zhòng、齐
 齐桓公、Qí Huán Gōng、齐
 宁戚、Níng Qī、卫
 宾须无、Bīn Xū Wú、齐
-郑厉公、Zhèng Lì Gōng、郑
+郑厉公（子突）、Zhèng Lì Gōng、郑
 叔詹、Shū Zhān、郑
 傅瑕、Fù Xiá、郑
 子仪、Zǐ Yí、郑

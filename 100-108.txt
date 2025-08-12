@@ -16,7 +16,7 @@
 晋鄙、Jìn Bǐ、魏
 卫庆、Wèi Qìng、魏
 秦昭襄王、Qín Zhāo Xiāngwáng、秦
-郑安平、Zhèng Ānpíng、秦→魏
+郑安平、Zhèng Ānpíng、秦/魏
 春申君（黄歇）、Chūnshēn Jūn (Huáng Xiē)、楚
 魏安釐王、Wèi Ānxīwáng、魏
 毛公、Máo Gōng、赵
@@ -67,7 +67,7 @@
 楚考烈王、Chǔ Kǎolièwáng、楚
 春申君（黄歇）、Chūnshēn Jūn (Huáng Xiē)、楚
 朱英、Zhū Yīng、魏
-樊於期、Fán Yúqī、秦→燕
+樊於期、Fán Yúqī、秦/燕
 长安君（成峤）、Cháng'ān Jūn (Chéng Qiáo)、秦
 吕不韦、Lǚ Bùwéi、秦
 蒙骜、Méng Áo、秦
@@ -130,7 +130,7 @@
 秦王政、Qín Wáng Zhèng、秦
 李信、Lǐ Xìn、秦
 韩王安、Hán Wáng Ān、韩
-樊於期、Fán Yúqī、秦→燕
+樊於期、Fán Yúqī、秦/燕
 太子丹、Tàizǐ Dān、燕
 夏扶、Xià Fú、燕
 宋意、Sòng Yì、燕
@@ -142,32 +142,30 @@
 第一百七回
 荆轲、Jīng Kē、燕
 燕太子丹、Yān Tàizǐ Dān、燕
-樊於期、Fán Yúqī、秦→燕
 秦王政、Qín Wáng Zhèng、秦
-秦舞阳、Qín Wǔyáng、燕
+王翦、Wáng Jiǎn、秦
+代王嘉（公子嘉）、Dài Wáng Jiā (Gōngzǐ Jiā)、赵
+樊於期、Fán Yúqī、秦/燕
 高渐离、Gāo Jiànlí、燕
-盖聂、Gài Niè、赵
 蒙嘉、Méng Jiā、秦
+秦舞阳、Qín Wǔyáng、燕
 夏无且、Xià Wúqiě、秦
 赵高、Zhào Gāo、秦
 胡姬、Hú Jī、秦
-胡亥、Hú Hài、秦
-王翦、Wáng Jiǎn、秦
+蒙武、Méng Wǔ、秦
 王贲、Wáng Bèn、秦
-李信、Lǐ Xìn、秦
-燕王喜、Yān Wáng Xǐ、燕
-鞠武、Jū Wǔ、燕
 夏扶、Xià Fú、燕
 宋意、Sòng Yì、燕
-代王嘉（公子嘉）、Dài Wáng Jiā (Gōngzǐ Jiā)、赵
+鞠武、Jū Wǔ、燕
+李信、Lǐ Xìn、秦
+燕王喜、Yān Wáng Xǐ、燕
+尉缭、Wèi Liáo、秦
 魏王假、Wèi Wáng Jiǎ、魏
 后胜、Hòu Shèng、齐
 齐王建、Qí Wáng Jiàn、齐
-尉缭、Wèi Liáo、秦
-项燕、Xiàng Yān、楚
 负刍、Fù Chú、楚
+项燕、Xiàng Yān、楚
 屈定、Qū Dìng、楚
-蒙武、Méng Wǔ、秦
 
 第一百八回
 王翦、Wáng Jiǎn、秦

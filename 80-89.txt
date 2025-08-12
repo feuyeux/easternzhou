@@ -31,13 +31,7 @@
 阚止、Kǎn Zhǐ、齐
 壬、Rén、齐
 陈恒（田常）、Chén Héng (Tián Cháng)、齐
-鲍息、Bào Xī、齐
-国书、Guó Shū、齐
-高无平、Gāo Wúpíng、齐
-宗楼、Zōng Lóu、齐
-公孙夏、Gōngsūn Xià、齐
-公孙挥、Gōngsūn Huī、齐
-闾丘明、Lǘqiū Míng、齐
+
 鲁哀公、Lǔ Āigōng、鲁
 季孙斯（季康子）、Jìsūn Sī (Jì Kāngzǐ)、鲁
 邾子益、Zhū Zǐyì、邾
@@ -52,11 +46,16 @@
 夫差、Fūchāi、吴
 伯嚭、Bó Pǐ、吴
 王孙骆、Wángsūn Luò、吴
+王子姑曹、Wángzǐ Gūcáo、吴
+胥门巢、Xūmén Cháo、吴
+展如、Zhǎn Rú、吴
+太子友、Tàizǐ Yǒu、吴
+王孙弥庸、Wángsūn Míyōng、吴
 赵鞅、Zhào Yǎng、晋
 董褐、Dǒng Hé、晋
 晋定公、Jìn Dìnggōng、晋
 鲁哀公、Lǔ Āigōng、鲁
-卫君（不详）、Wèi Jūn、卫
+卫出公（辄）、Wèi Chūgōng (Zhé)、卫
 蒯瞆、Kuǎi Guì、卫
 孔姬、Kǒng Jī、卫
 孔悝、Kǒng Kuī、卫
@@ -65,7 +64,17 @@
 孟黡、Mèng Yǎn、卫
 高柴、Gāo Chái、鲁
 子路、Zǐ Lù、鲁
-卫出公（辄）、Wèi Chūgōng (Zhé)、卫
+鲍息、Bào Xī、齐
+国书、Guó Shū、齐
+高无平、Gāo Wúpíng、齐
+宗楼、Zōng Lóu、齐
+公孙夏、Gōngsūn Xià、齐
+公孙挥、Gōngsūn Huī、齐
+闾丘明、Lǘqiū Míng、齐
+诸稽郢、Zhūjī Yǐng、越
+范蠡、Fàn Lǐ、越
+文种、Wén Zhǒng、越
+泄庸、Xiè Yōng、越
 
 第八十三回
 白公胜、Bái Gōng Shèng、楚
@@ -126,7 +135,6 @@
 田忌、Tián Jì、齐
 段朋、Duàn Péng、齐
 张丑、Zhāng Chǒu、齐
-鲁穆公（再）、Lǔ Mùgōng、鲁
 魏文侯（斯）、Wèi Wénhóu (Sī)、魏
 翟璜、Zhái Huáng、魏
 李克、Lǐ Kè、魏

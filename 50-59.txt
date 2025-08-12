@@ -11,7 +11,10 @@
 公冉务人、Gōngrǎn Wùrén、鲁
 齐惠公、Qí Huìgōng、齐
 鲁宣公、Lǔ Xuāngōng、鲁
+叔肹、Shū Xī、鲁
 周匡王、Zhōu Kuāngwáng、周
+郑姬、Zhèng Jī、楚
+蔡女、Cài Nǚ、楚
 申无畏、Shēn Wúwèi、楚
 楚庄王、Chǔ Zhuāngwáng、楚
 苏从、Sū Cóng、楚
@@ -27,8 +30,11 @@
 赵穿、Zhào Chuān、晋
 赵朔、Zhào Shuò、晋
 韩厥、Hán Jué、晋
+臾骈、Yú Pián、晋
 晋灵公、Jìn Línggōng、晋
 屠岸贾、Tú'àn Jiǎ、晋
+獒奴、Áo Nú、晋
+士会、Shì Huì、晋
 鉏麑、Chú Ní、晋
 提弥明、Tí Mímíng、晋
 灵辄、Líng Zhé、晋
@@ -50,14 +56,21 @@
 王孙满、Wángsūn Mǎn、周
 斗越椒、Dòu Yuèjiāo、楚
 斗贲皇、Dòu Bēnhuáng、楚/晋
+斗旗、Dòu Qí、楚
 蔿贾、Wěi Jiǎ、楚
 乐伯、Lè Bó、楚
 潘尪、Pān Wāng、楚
+熊负羁、Xióng Fùjī、楚
 公子侧、Gōngzǐ Cè、楚
 公子婴齐、Gōngzǐ Yīngqí、楚
 养繇基（养由基）、Yǎng Yóujī、楚
+屈荡、Qū Dàng、楚
+斗生（斗克黄）、Dòu Shēng (Dòu Kèhuáng)、楚
 沈尹虞邱、Shěn Yǐn Yúqiū、楚
-孙叔敖、Sūn Shū'áo、楚
+孙叔敖（蔿敖）、Sūn Shū'áo (Wěi Áo)、楚
+许姬、Xǔ Jī、楚
+姜氏、Jiāng Shì、楚
+樊姬、Fán Jī、楚
 郑穆公、Zhèng Mùgōng、郑
 郑灵公、Zhèng Línggōng、郑
 公子宋（子公）、Gōngzǐ Sòng (Zǐ Gōng)、郑
@@ -83,9 +96,19 @@
 孔宁、Kǒng Níng、陈
 仪行父、Yí Xíngfù、陈
 泄冶、Xiè Yě、陈
+陈定公、Chén Dìnggōng、陈
+公子少西（子夏）、Gōngzǐ Shàoxī (Zǐ Xià)、陈
 夏御叔、Xià Yùshū、陈
 夏姬、Xià Jī、陈/郑
+公子蛮、Gōngzǐ Mán、郑
+夏征舒（子南）、Xià Zhēngshū (Zǐ Nán)、陈
 荷华、Hé Huá、陈
+楚庄王、Chǔ Zhuāngwáng、楚
+公子婴齐、Gōngzǐ Yīngqí、楚
+荀林父、Xún Línfù、晋
+郤缺、Xì Quē、晋
+晋成公、Jìn Chénggōng、晋
+晋景公、Jìn Jǐnggōng、晋
 
 第五十三回
 泄冶、Xiè Yě、陈
@@ -100,9 +123,18 @@
 连尹襄老、Lián Yǐn Xiānglǎo、楚
 公子婴齐、Gōngzǐ Yīngqí、楚/陈
 公子侧、Gōngzǐ Cè、楚
+公子谷臣、Gōngzǐ Gǔchén、楚
+屈荡、Qū Dàng、楚
+潘党、Pān Dǎng、楚
+乐伯、Lè Bó、楚
+许伯、Xǔ Bó、楚
+摄叔、Shè Shū、楚
+熊负羁、Xióng Fùjī、楚
+许偃、Xǔ Yǎn、楚
 辕颇、Yuán Pō、陈
 侨如、Qiáo Rú、陈
 陈成公（午）、Chén Chénggōng (Wǔ)、陈
+蔡鸠居、Cài Jiūjū、楚
 申叔时、Shēn Shūshí、楚
 郑襄公、Zhèng Xiānggōng、郑
 荀林父、Xún Lín Fù、晋
@@ -135,6 +167,7 @@
 鲍癸、Bào Guǐ、晋
 郑襄公、Zhèng Xiānggōng、郑
 皇戍、Huáng Shù、郑
+公子张、Gōngzǐ Zhāng、郑
 楚庄王、Chǔ Zhuāngwáng、楚
 孙叔敖、Sūn Shū'áo、楚
 伍参、Wǔ Shēn、楚
@@ -144,15 +177,20 @@
 乐伯、Lè Bó、楚
 许伯、Xǔ Bó、楚
 摄叔、Shè Shū、楚
+潘党、Pān Dǎng、楚
 蔡鸠居、Cài Jiūjū、楚
 公子谷臣、Gōngzǐ Gǔchén、楚
 熊负羁、Xióng Fùjī、楚
 许偃、Xǔ Yǎn、楚
+优孟、Yōu Mèng、楚
+孙安、Sūn Ān、楚
+薳凭、Wěi Píng、楚
 
 第五十五回
 申舟（申无畏）、Shēn Zhōu (Shēn Wúwèi)、楚
 申犀、Shēn Xī、楚
 华元、Huá Yuán、宋
+乐婴齐、Lè Yīngqí、宋
 解扬、Jiě Yáng、晋
 楚庄王、Chǔ Zhuāngwáng、楚
 公子侧（子反）、Gōngzǐ Cè (Zǐ Fǎn)、楚
